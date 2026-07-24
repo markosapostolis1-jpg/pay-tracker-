@@ -1,0 +1,12 @@
+{
+  "name": "Pay Tracker",
+  "short_name": "Pay Tracker",
+  "description": "Track paydays, second job payments, and subscriptions",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#16181d",
+  "theme_color": "#6366f1",
+  "icons": [
+    { "src": "icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
